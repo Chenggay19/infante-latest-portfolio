@@ -83,7 +83,6 @@ const projects = {
     {
       title: "Smart Restroom: A Preventive Maintenance System Using Machine Learning Algorithm",
       role: "UI/UX Designer",
-      year: "2023",
       image: "/assets/Smart R.png",
       description:
         "A predictive maintenance platform designed to monitor restroom facilities and identify potential issues before failures occur. The interface focuses on clear data visualization, structured dashboards, and intuitive alerts to help maintenance teams quickly detect problems and respond efficiently.",
@@ -93,7 +92,6 @@ const projects = {
     {
       title: "Atreus: Mobile Application for Male Mental, Sexual & Reproductive Health",
       role: "UI Designer",
-      year: "2024",
       image: "/assets/Atreus.png",
       description:
         "A mobile health platform designed to provide accessible information, self-assessment tools, and support resources for men’s mental, sexual, and reproductive health. The interface emphasizes clarity, privacy, and approachable design to encourage engagement and reduce stigma around sensitive health topics.",
@@ -103,7 +101,6 @@ const projects = {
     {
       title: "Learning Management System",
       role: "UI Designer",
-      year: "2023",
       image: "/assets/LMS.png",
       description:
         "A structured learning platform designed to help educators manage courses, track student progress, and deliver learning materials efficiently. The interface focuses on clear navigation, organized dashboards, and consistent UI components to simplify the teaching and learning experience.",
@@ -115,7 +112,6 @@ const projects = {
     {
       title: "CMTHoldings Inc. Website",
       role: "Website Designer & SEO Manager",
-      year: "2024",
       image: "/assets/cmth.png",
       description:
         "Designed structured web interfaces that support internal operations and digital services. The work focused on improving navigation clarity, organizing complex information, and creating responsive layouts that help users access key business tools more efficiently.",
@@ -125,7 +121,6 @@ const projects = {
     {
       title: "Gatchalian, Tangalin, & Co.",
       role: "Website Designer & SEO Manager",
-      year: "2024",
       image: "/assets/gtc.png",
       description:
         "Created a clean and professional website interface that communicates services clearly while maintaining a strong visual hierarchy. The layout focuses on structured content, intuitive navigation, and responsive design to enhance accessibility for clients and partners.",
@@ -135,7 +130,6 @@ const projects = {
     {
       title: "BlackCoders Group Inc.",
       role: "Website Design & SEO Manager",
-      year: "2025",
       image: "/assets/bcgi.png",
       description:
         "Led the design of web and product interfaces, creating structured UX flows and scalable UI components for multiple digital platforms. The work focused on usability, consistent design systems, and responsive layouts that support both product functionality and user engagement.",
@@ -515,9 +509,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      <footer className="site-footer">
-        <p>Crafted for 2026 with a minimal dark system, soft depth, and responsive rhythm.</p>
-      </footer>
+      <footer className="site-footer" />
     </div>
   );
 }

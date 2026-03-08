@@ -24,7 +24,7 @@ export function ProjectCard({ project }) {
       <div className="project-card__content">
         <div className="project-card__meta">
           <span>{project.role}</span>
-          <span>{project.year}</span>
+          {project.year != null && project.year !== "" && <span>{project.year}</span>}
         </div>
         <h3>{project.title}</h3>
         <p>{project.description}</p>
